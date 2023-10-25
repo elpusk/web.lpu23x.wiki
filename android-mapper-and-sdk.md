@@ -66,6 +66,9 @@
       - LPU237_tools_msr_set_default
       - LPU237_tools_msr_get_ibutton_start_zero_base_offset_of_range
 
+- 기타 사항.
+  - 개발 기간 : 기본값 3개월(예측 불가능해서-_-;;)
+  - 개발 진행 여부 :  미정(당사 사장님 허가 필요-_-;;)
 
 
 
