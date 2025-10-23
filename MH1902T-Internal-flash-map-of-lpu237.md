@@ -1,4 +1,4 @@
-## MH1902T Internal flash map of lpu237 
+## MH1902T Internal flash map
   - total size : 1M bytes
   - total pages : 256x16 pages( 1 page = 256 bytes)
   - page is write unit.
